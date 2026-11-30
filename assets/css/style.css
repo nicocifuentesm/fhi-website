@@ -291,6 +291,22 @@ h4, .h4 {
   transition: background 0.35s var(--ease), box-shadow 0.35s var(--ease);
 }
 
+/* Velo superior para legibilidad del header transparente sobre fotos claras */
+.site-header:not(.is-scrolled):not(.is-solid)::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 160%;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 10, 10, 0.62) 0%,
+    rgba(10, 10, 10, 0.34) 55%,
+    rgba(10, 10, 10, 0) 100%
+  );
+  pointer-events: none;
+  z-index: -1;
+}
+
 .site-header__inner {
   display: flex;
   align-items: center;
@@ -391,6 +407,13 @@ h4, .h4 {
 .site-header.is-scrolled .lang-switch,
 .site-header.is-solid .lang-switch { color: var(--negro); }
 .lang-switch a { opacity: 0.55; transition: opacity 0.2s; }
+.site-header:not(.is-scrolled):not(.is-solid) .lang-switch a { opacity: 0.8; }
+.site-header:not(.is-scrolled):not(.is-solid) .site-nav a,
+.site-header:not(.is-scrolled):not(.is-solid) .lang-switch,
+.site-header:not(.is-scrolled):not(.is-solid) .header-portal,
+.site-header:not(.is-scrolled):not(.is-solid) .site-nav a.is-active {
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+}
 .lang-switch a:hover,
 .lang-switch a.is-active { opacity: 1; color: var(--naranja); }
 .lang-switch span { opacity: 0.4; }
