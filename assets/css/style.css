@@ -1384,6 +1384,18 @@ textarea:focus-visible {
 }
 .portal-msg.is-error { border-left-color: #e74c3c; }
 
+/* Aviso de seguridad en la página de correo */
+.mail-notice {
+  margin-top: 24px;
+  padding: 16px 18px;
+  border-left: 3px solid var(--naranja);
+  background: var(--gris-claro);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--gris-medio);
+}
+.mail-notice strong { color: var(--negro); }
+
 .portal-field { margin-bottom: 18px; }
 .portal-field label {
   display: block;
