@@ -108,6 +108,8 @@ El contenido de la sección Servicios vive en **un solo archivo**: `_build/servi
 
 ```bash
 python3 _build/build_services.py   # regenera hub, 5 páginas ES + 5 EN, home, selects de contacto, sitemap.xml y 404
+python3 _build/build_home.py       # reescribe Home y Nosotros/About (contenido en el propio script)
+python3 _build/build_pages.py      # reescribe Proyectos, Publicaciones, Sostenibilidad, Empleo y texto de Contacto
 ```
 
 Para agregar un servicio nuevo: añadir su bloque en `SERVICES` y su clave en `ORDER`, y sumar su slug a

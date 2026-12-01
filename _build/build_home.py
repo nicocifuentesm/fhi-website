@@ -48,7 +48,7 @@ C = {
             ("QA de obra", "QA de construcción de drenes", "constructibilidad.webp", "Profesionales revisando planos en obra"),
             ("Ingeniería", "Ingeniería de prefactibilidad para el cierre de una fundición", "proyecto-cierre-1.webp", "Instalación minera en etapa de cierre"),
         ],
-        "contact_office": "Chile · Atención en todo el país",
+        "contact_office": "Santiago, Chile · Atención en todo el país",
         "about_proof_alt": "Equipo de FHI en terreno",
     },
     "en": {
@@ -82,7 +82,7 @@ C = {
             ("Site QA", "Construction QA of drains", "constructibilidad.webp", "Professionals reviewing drawings on site"),
             ("Engineering", "Pre-feasibility engineering for a smelter closure", "proyecto-cierre-1.webp", "Mining facility at closure stage"),
         ],
-        "contact_office": "Chile · Serving the whole country",
+        "contact_office": "Santiago, Chile · Serving the whole country",
         "about_proof_alt": "FHI team in the field",
     },
 }
