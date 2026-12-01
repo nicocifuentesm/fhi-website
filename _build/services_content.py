@@ -886,6 +886,11 @@ HUB = {
         "desc": "Ingeniería de la construcción, campañas geotécnicas e hidrogeológicas, talleres de valor, ITO y CQA, y gestión de proyectos para minería en Chile.",
         "h1": "Ingeniería, terreno y control para proyectos mineros",
         "lead": "Cinco servicios integrados para llevar su proyecto minero desde la ingeniería hasta la construcción y el control de obra, con un único responsable y el estándar que exige la gran minería chilena.",
+        "stats": [
+            ("15", "+", "Años de experiencia del equipo en proyectos de la gran minería privada de Chile"),
+            ("5", "", "Líneas de servicio integradas, de la ingeniería a la construcción"),
+            ("4", "", "Tipos de obra donde aplicamos nuestras capacidades"),
+        ],
         "grid_overline": "Líneas de servicio",
         "grid_h2": "Cinco servicios, un mismo estándar técnico",
         "stage_h2": "Servicios por etapa del proyecto",
@@ -920,6 +925,11 @@ HUB = {
         "desc": "Construction engineering, geotechnical and hydrogeological campaigns, value workshops, ITO and CQA, and project management for mining in Chile.",
         "h1": "Engineering, field work and control for mining projects",
         "lead": "Five integrated services that take your mining project from engineering to construction and works control, with one point of responsibility and the standard demanded by large-scale mining in Chile.",
+        "stats": [
+            ("15", "+", "Years of team experience on large-scale private mining projects in Chile"),
+            ("5", "", "Integrated service lines, from engineering to construction"),
+            ("4", "", "Types of mining works where we apply our capabilities"),
+        ],
         "grid_overline": "Service lines",
         "grid_h2": "Five services, one technical standard",
         "stage_h2": "Services by project stage",

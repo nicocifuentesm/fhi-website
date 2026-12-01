@@ -63,6 +63,8 @@ def read_shell(lang):
     pre = s[s.index("<body>"): s.index('<main id="main">')]
     post = s[s.index("</main>") + len("</main>"):]
     hero = re.search(r'(<section class="hero hero--page hero--layered".*?</section>)', s, re.S).group(1)
+    # keep the template clean: CTA buttons are added per page, never inherited
+    hero = re.sub(r'(<div class="btn-group mt-32">.*?</div>)', "", hero, flags=re.S)
     cta = re.search(r'(<section class="cta-banner cta-banner--layered">.*?</section>)', s, re.S).group(1)
     return pre, post, hero, cta
 
@@ -418,6 +420,10 @@ def build_hub(lang):
 
     hero = hero_html(hero_tpl, ui['services'], hb['h1'])
     hero = hero.replace("</h1>", f'</h1><div class="btn-group mt-32"><a class="btn btn--primary" href="{ui["contact_path"]}">{esc_t(ui["cta_btn"])}</a></div>', 1)
+    hub_stats = "\n        ".join(
+        f'<div class="stat"><div class="stat__number" data-count="{n}" data-prefix="{pre}">{pre}{n}</div><div class="stat__label">{esc_t(label)}</div></div>'
+        for n, pre, label in hb["stats"]
+    )
     route = "".join(
         f'<li><strong>{esc_t(label)}</strong><span>{links}</span></li>'
         for (label, items) in hb["stage_meta"]
@@ -429,6 +435,9 @@ def build_hub(lang):
     <section class="section"><div class="container">
       <p class="lead reveal" style="max-width:860px">{esc_t(hb['lead'])}</p>
       <ol class="route reveal" aria-label="{esc_t(hb['stage_h2'])}">{route}</ol>
+      <div class="stats stats--3 reveal">
+        {hub_stats}
+      </div>
     </div></section>
 
     <section class="section section--gray" id="servicios" style="padding-top:0">
