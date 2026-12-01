@@ -416,11 +416,19 @@ def build_hub(lang):
     lis = "".join(f"<li>{esc_t(i)}</li>" for i in hb["stage_ditems"])
     why = process_html(lang, hb["why"], hb["why_overline"], hb["why_h2"])
 
-    main = f"""{hero_html(hero_tpl, ui['services'], hb['h1'])}
+    hero = hero_html(hero_tpl, ui['services'], hb['h1'])
+    hero = hero.replace("</h1>", f'</h1><div class="btn-group mt-32"><a class="btn btn--primary" href="{ui["contact_path"]}">{esc_t(ui["cta_btn"])}</a></div>', 1)
+    route = "".join(
+        f'<li><strong>{esc_t(label)}</strong><span>{links}</span></li>'
+        for (label, items) in hb["stage_meta"]
+        for links in [" · ".join(f'<a href="{url(lang, k)}">{esc_t(svc(k, lang)["nav"])}</a>' for k, _ in items)]
+    )
+    main = f"""{hero}
 {breadcrumb_html(lang, trail)}
 
     <section class="section"><div class="container">
       <p class="lead reveal" style="max-width:860px">{esc_t(hb['lead'])}</p>
+      <ol class="route reveal" aria-label="{esc_t(hb['stage_h2'])}">{route}</ol>
     </div></section>
 
     <section class="section section--gray" id="servicios" style="padding-top:0">

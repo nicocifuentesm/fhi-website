@@ -884,7 +884,7 @@ HUB = {
     "es": {
         "title": "Servicios de ingeniería y construcción para minería | FHI",
         "desc": "Ingeniería de la construcción, campañas geotécnicas e hidrogeológicas, talleres de valor, ITO y CQA, y gestión de proyectos para minería en Chile.",
-        "h1": "Servicios de ingeniería y construcción para la minería",
+        "h1": "Ingeniería, terreno y control para proyectos mineros",
         "lead": "Cinco servicios integrados para llevar su proyecto minero desde la ingeniería hasta la construcción y el control de obra, con un único responsable y el estándar que exige la gran minería chilena.",
         "grid_overline": "Líneas de servicio",
         "grid_h2": "Cinco servicios, un mismo estándar técnico",
@@ -918,7 +918,7 @@ HUB = {
     "en": {
         "title": "Engineering & Construction Services for Mining | FHI",
         "desc": "Construction engineering, geotechnical and hydrogeological campaigns, value workshops, ITO and CQA, and project management for mining in Chile.",
-        "h1": "Engineering and construction services for mining",
+        "h1": "Engineering, field work and control for mining projects",
         "lead": "Five integrated services that take your mining project from engineering to construction and works control, with one point of responsibility and the standard demanded by large-scale mining in Chile.",
         "grid_overline": "Service lines",
         "grid_h2": "Five services, one technical standard",
