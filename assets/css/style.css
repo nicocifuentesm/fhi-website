@@ -2032,6 +2032,8 @@ textarea:focus-visible {
   max-width: 700px;
 }
 .cta-banner h2 { margin-bottom: 28px; }
+/* Layered CTA: keep the content (and its button) above the overlay layers */
+.cta-banner--layered .container { z-index: 5; }
 
 /* --------------------------------------------------------------------------
    Values
