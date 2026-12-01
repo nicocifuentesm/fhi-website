@@ -61,7 +61,7 @@ T = {
         "insights": {
             "title": "Publicaciones | FHI Ingeniería y Construcción",
             "desc": "Notas técnicas de FHI sobre constructibilidad, campañas geotécnicas e hidrogeológicas, ITO y CQA, y decisiones de ingeniería con CAPEX y OPEX.",
-            "lead": "Notas técnicas sobre cómo abordamos cada etapa de un proyecto minero. Solicite la que le interese y se la enviaremos por correo.",
+            "lead": "Notas técnicas sobre cómo abordamos cada etapa de un proyecto minero.",
             "btn": "Solicitar nota",
             "modal_btn": "Solicitar documento",
             "articles": [
@@ -97,7 +97,7 @@ T = {
             ],
             "doc_over": "Documento",
             "doc_h3": "Presentación de capacidades FHI",
-            "doc_p": "Resumen de servicios, metodología y estándares de ejecución de FHI. Disponible para clientes y partners.",
+            "doc_p": "Resumen de servicios, metodología y estándares de ejecución de FHI.",
             "doc_btn": "Solicitar PDF",
             "cta_h2": "¿Necesita apoyo en constructibilidad, campañas de terreno o inspección de obra?",
             "modal_btn": "Solicitar documento",
@@ -158,7 +158,7 @@ T = {
         "insights": {
             "title": "Insights | FHI Engineering & Construction",
             "desc": "FHI technical notes on constructability, geotechnical and hydrogeological campaigns, ITO and CQA, and engineering decisions with CAPEX and OPEX.",
-            "lead": "Technical notes on how we approach each stage of a mining project. Request the one you are interested in and we will send it by email.",
+            "lead": "Technical notes on how we approach each stage of a mining project.",
             "btn": "Request note",
             "modal_btn": "Request document",
             "articles": [
@@ -194,7 +194,7 @@ T = {
             ],
             "doc_over": "Document",
             "doc_h3": "FHI capabilities presentation",
-            "doc_p": "A summary of FHI's services, methodology and execution standards. Available to clients and partners.",
+            "doc_p": "A summary of FHI's services, methodology and execution standards.",
             "doc_btn": "Request PDF",
             "cta_h2": "Need support with constructability, field campaigns or works inspection?",
             "modal_btn": "Request document",
@@ -310,9 +310,6 @@ def build_insights(lang):
             <h3>{t(title)}</h3>
             <p>{t(desc)}</p>
           </div>
-          <div>
-            <a class="btn btn--outline-dark btn--sm" href="#" data-download data-download-title="{a(title)}">{t(c['btn'])}</a>
-          </div>
         </article>
 """
     body = f"""{hero}
@@ -358,7 +355,6 @@ def build_sustain(lang):
             <span class="overline">{t(c['doc_over'])}</span>
             <h3>{t(c['doc_h3'])}</h3>
             <p class="text-muted">{t(c['doc_p'])}</p>
-            <a class="btn btn--primary mt-24" href="#" data-download data-download-title="{a(c['doc_h3'])}">{t(c['doc_btn'])}</a>
           </div>
         </div>
       </div>
