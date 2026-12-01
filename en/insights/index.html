@@ -26,6 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css?v=20261202">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 
@@ -86,7 +87,7 @@
           <img src="/assets/img/hero-layered-bg.webp" alt="" width="1920" height="1080" fetchpriority="high">
         </div>
         <div class="hero__layer hero__layer--logo">
-          <img src="/assets/logo/fhi-logo-white-solid.svg" alt="" width="520" height="500">
+          <img src="/assets/logo/fhi-logo-white-solid.svg" alt="" width="520" height="500" loading="lazy" decoding="async">
         </div>
         <div class="hero__layer hero__layer--fg">
           <img src="/assets/img/hero-layered-fg.webp" alt="" width="1920" height="1080" fetchpriority="high">
@@ -102,63 +103,57 @@
       <p class="lead reveal mb-48">Technical notes on how we approach each stage of a mining project.</p>
       <div class="article-list">
         <article class="article-row reveal">
-          <div class="article-row__img"><img src="/assets/img/publicacion-constructibilidad.webp" alt="" width="560" height="350" loading="lazy"></div>
+          <div class="article-row__img"><img src="/assets/img/publicacion-constructibilidad.webp" srcset="/assets/img/publicacion-constructibilidad-800.webp 800w, /assets/img/publicacion-constructibilidad.webp 1920w" sizes="(min-width: 1024px) 420px, 100vw" alt="" width="560" height="350" loading="lazy" decoding="async"></div>
           <div>
             <div class="article-row__meta">Constructability · Engineering</div>
             <h3>Constructability workshop: what to review before building</h3>
             <p>Interferences, construction method, temporary facilities, risks and execution sequence, resolved before they reach the site.</p>
           </div>
+          <div>
+            <a class="btn btn--outline-dark btn--sm" href="/en/insights/constructability-workshop/">Read note</a>
+          </div>
         </article>
         <article class="article-row reveal">
-          <div class="article-row__img"><img src="/assets/img/servicio-campanas.webp" alt="" width="560" height="350" loading="lazy"></div>
+          <div class="article-row__img"><img src="/assets/img/servicio-campanas.webp" srcset="/assets/img/servicio-campanas-800.webp 800w, /assets/img/servicio-campanas.webp 1600w" sizes="(min-width: 1024px) 420px, 100vw" alt="" width="560" height="350" loading="lazy" decoding="async"></div>
           <div>
             <div class="article-row__meta">Field campaigns · Geotechnics and hydrogeology</div>
             <h3>Geotechnical and hydrogeological campaigns under one point of responsibility</h3>
             <p>From contractor tendering to the final report: how a campaign is executed, tested, supervised and delivered with data traceability.</p>
           </div>
+          <div>
+            <a class="btn btn--outline-dark btn--sm" href="/en/insights/field-campaigns-single-responsibility/">Read note</a>
+          </div>
         </article>
         <article class="article-row reveal">
-          <div class="article-row__img"><img src="/assets/img/servicio-ito-cqa.webp" alt="" width="560" height="350" loading="lazy"></div>
+          <div class="article-row__img"><img src="/assets/img/servicio-ito-cqa.webp" srcset="/assets/img/servicio-ito-cqa-800.webp 800w, /assets/img/servicio-ito-cqa.webp 1600w" sizes="(min-width: 1024px) 420px, 100vw" alt="" width="560" height="350" loading="lazy" decoding="async"></div>
           <div>
             <div class="article-row__meta">ITO and CQA · Construction</div>
             <h3>Quality assurance on tailings dams</h3>
             <p>From the quality plan and the project inspection and test plan to NCR follow-up, punch lists and as-built reports.</p>
           </div>
+          <div>
+            <a class="btn btn--outline-dark btn--sm" href="/en/insights/quality-assurance-tailings-dams/">Read note</a>
+          </div>
         </article>
         <article class="article-row reveal">
-          <div class="article-row__img"><img src="/assets/img/servicio-backoffice.webp" alt="" width="560" height="350" loading="lazy"></div>
+          <div class="article-row__img"><img src="/assets/img/servicio-backoffice.webp" srcset="/assets/img/servicio-backoffice-800.webp 800w, /assets/img/servicio-backoffice.webp 1600w" sizes="(min-width: 1024px) 420px, 100vw" alt="" width="560" height="350" loading="lazy" decoding="async"></div>
           <div>
             <div class="article-row__meta">CAPEX and OPEX · Engineering</div>
             <h3>Engineering trade-off: deciding with CAPEX and OPEX</h3>
             <p>How to compare alternatives with a decision matrix based on investment and operating costs.</p>
           </div>
+          <div>
+            <a class="btn btn--outline-dark btn--sm" href="/en/insights/capex-opex-trade-off/">Read note</a>
+          </div>
         </article>
       </div>
     </div></section>
   </main>
-  <div class="modal" id="download-modal" role="dialog" aria-modal="true">
-    <div class="modal__backdrop" data-modal-close></div>
-    <div class="modal__box">
-      <button class="modal__close" type="button" data-modal-close aria-label="Close">×</button>
-      <span class="overline">Download</span>
-      <h3 class="mb-24" data-modal-title>Technical publication</h3>
-      <p class="text-muted mb-24">Complete the form to receive the PDF by email.</p>
-      <form action="https://formsubmit.co/contacto@fhi.cl" method="POST">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
-        <input type="hidden" name="_subject" value="FHI publication download">
-        <div class="form-group"><label for="dl-name">Name</label><input id="dl-name" name="name" required></div>
-        <div class="form-group"><label for="dl-email">Work email</label><input id="dl-email" name="email" type="email" required></div>
-        <div class="form-group"><label for="dl-co">Company</label><input id="dl-co" name="company"></div>
-        <button class="btn btn--primary" type="submit">Submit &amp; download</button>
-      </form>
-    </div>
-  </div>
     <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="/assets/logo/fhi-logo-white.svg" alt="FHI" width="100" height="96">
+          <img src="/assets/logo/fhi-logo-white.svg" alt="FHI" width="100" height="96" loading="lazy" decoding="async">
           <p>Engineering and construction for mining: constructability, geotechnical and hydrogeological campaigns, construction inspection (ITO) and CQA.</p>
         </div>
         <div class="footer-col"><h4>Services</h4>

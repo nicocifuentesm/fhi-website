@@ -2958,3 +2958,98 @@ textarea:focus-visible {
     line-height: 1;
   }
 }
+
+/* Technical notes + work-type pages */
+.article { max-width: 760px; margin: 0 auto; }
+.article__meta { font-family: var(--font-display); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gris-medio); margin-bottom: 20px; }
+.article .lead { max-width: none; color: var(--negro); margin-bottom: 8px; }
+.article__body h2 { margin: 48px 0 16px; font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+.article__body p { color: var(--gris-medio); margin-bottom: 16px; }
+.article__body ul { margin: 0 0 16px; padding: 0; list-style: none; border-top: 1px solid var(--gris-linea); }
+.article__body li { padding: 12px 0 12px 22px; border-bottom: 1px solid var(--gris-linea); color: var(--negro); position: relative; line-height: 1.6; }
+.article__body li::before { content: ""; position: absolute; left: 0; top: 21px; width: 8px; height: 8px; background: var(--naranja); }
+.article__service { margin-top: 40px; padding: 20px 24px; background: var(--gris-claro); border-left: 3px solid var(--naranja); }
+.article__service a { color: var(--negro); text-decoration: underline; text-decoration-color: var(--naranja); text-underline-offset: 3px; }
+a.value-item { display: block; color: inherit; text-decoration: none; transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease); }
+a.value-item:hover { transform: translateY(-3px); box-shadow: var(--sombra-hover); }
+
+/* ==========================================================================
+   Accessibility and UX refinements
+   ========================================================================== */
+:root { --naranja-texto: #B45309; } /* AA contrast (5.0:1) for orange text on light backgrounds */
+.overline,
+.job-card__meta,
+.service-card__num,
+.deliverables h4,
+.contact-info__item strong,
+.service-detail__body a:not(.btn),
+.faq summary::after,
+.faq details a,
+.route li::before,
+.insight-card__link,
+.text-orange { color: var(--naranja-texto); }
+/* brand orange stays on dark backgrounds (7.6:1 on black) */
+.hero .overline,
+.section--dark .overline,
+.cta-banner .overline,
+.site-footer .overline { color: var(--naranja); }
+
+/* Hero eyebrow stays legible over the logo layer */
+.hero__content .overline {
+  display: inline-block;
+  padding: 6px 12px;
+  background: rgba(10, 10, 10, 0.62);
+  color: var(--naranja);
+  text-shadow: none;
+}
+
+/* Dark text on orange buttons: 7.6:1 instead of 2.6:1 */
+.btn--primary,
+.btn--primary:hover,
+.btn--primary:focus-visible { color: var(--negro); }
+
+/* Header: a single prominent CTA; Portal becomes a quiet text link */
+.header-portal {
+  border: 0 !important;
+  background: none !important;
+  padding: 8px 6px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+.header-portal:hover,
+.header-portal.is-active {
+  text-decoration: underline;
+  text-decoration-color: var(--naranja);
+  text-underline-offset: 6px;
+}
+
+/* Touch targets >= 44px on touch devices */
+@media (pointer: coarse) {
+  .btn--sm,
+  .filter-btn { min-height: 44px; }
+  .footer-col a,
+  .mobile-nav a,
+  .breadcrumb a,
+  .lang-switch a { display: inline-flex; align-items: center; min-height: 44px; }
+  .footer-col a { display: flex; }
+}
+
+/* Compact cookie banner on phones (full legal text kept) */
+@media (max-width: 767px) {
+  .cookie-banner { padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); }
+  .cookie-banner__inner { gap: 10px; }
+  .cookie-banner p { font-size: 12.5px; line-height: 1.4; }
+  .cookie-banner__actions { width: 100%; }
+  .cookie-banner__actions .btn { flex: 1; padding: 10px 12px; font-size: 13px; }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1 !important; transform: none !important; }
+}

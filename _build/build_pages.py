@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import build_home as bh  # noqa: E402
+import build_content as bc  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -23,16 +24,16 @@ def a(s):
 
 PAGES = {
     "es": {
-        "projects": "es/proyectos.html",
-        "insights": "es/publicaciones.html",
+        "projects": "es/proyectos/index.html",
+        "insights": "es/publicaciones/index.html",
         "sustain": "es/sostenibilidad.html",
         "careers": "es/empleo.html",
         "contact": "es/contacto.html",
         "contact_path": "/es/contacto/",
     },
     "en": {
-        "projects": "en/projects.html",
-        "insights": "en/insights.html",
+        "projects": "en/projects/index.html",
+        "insights": "en/insights/index.html",
         "sustain": "en/sustainability.html",
         "careers": "en/careers.html",
         "contact": "en/contact.html",
@@ -62,7 +63,7 @@ T = {
             "title": "Publicaciones | FHI Ingeniería y Construcción",
             "desc": "Notas técnicas de FHI sobre constructibilidad, campañas geotécnicas e hidrogeológicas, ITO y CQA, y decisiones de ingeniería con CAPEX y OPEX.",
             "lead": "Notas técnicas sobre cómo abordamos cada etapa de un proyecto minero.",
-            "btn": "Solicitar nota",
+            "btn": "Leer nota",
             "modal_btn": "Solicitar documento",
             "articles": [
                 ("Constructibilidad · Ingeniería", "Taller de constructibilidad: qué revisar antes de construir",
@@ -159,7 +160,7 @@ T = {
             "title": "Insights | FHI Engineering & Construction",
             "desc": "FHI technical notes on constructability, geotechnical and hydrogeological campaigns, ITO and CQA, and engineering decisions with CAPEX and OPEX.",
             "lead": "Technical notes on how we approach each stage of a mining project.",
-            "btn": "Request note",
+            "btn": "Read note",
             "modal_btn": "Request document",
             "articles": [
                 ("Constructability · Engineering", "Constructability workshop: what to review before building",
@@ -274,8 +275,8 @@ def build_projects(lang):
           </article>
 """
     works = "".join(
-        f'<div class="value-item reveal{" reveal-delay-1" if i % 2 else ""}"><h3>{t(h)}</h3><p>{t(d)}</p></div>'
-        for i, (h, d) in enumerate(c["works"])
+        f'<a class="value-item reveal{" reveal-delay-1" if i % 2 else ""}" href="{bc.work_url(lang, k)}"><h3>{t(h)}</h3><p>{t(d)}</p></a>'
+        for i, ((h, d), k) in enumerate(zip(c["works"], bc.WORK_ORDER))
     )
     body = f"""{hero}
     <section class="section"><div class="container">
@@ -302,13 +303,16 @@ def build_insights(lang):
     pre = bh.set_meta(pre, c["title"], c["desc"])
     hero = hero_of(main)
     rows = ""
-    for meta, title, desc, img in c["articles"]:
+    for (meta, title, desc, img), nkey in zip(c["articles"], bc.NOTE_ORDER):
         rows += f"""        <article class="article-row reveal">
           <div class="article-row__img"><img src="/assets/img/{img}" alt="" width="560" height="350" loading="lazy"></div>
           <div>
             <div class="article-row__meta">{t(meta)}</div>
             <h3>{t(title)}</h3>
             <p>{t(desc)}</p>
+          </div>
+          <div>
+            <a class="btn btn--outline-dark btn--sm" href="{bc.note_url(lang, nkey)}">{t(c['btn'])}</a>
           </div>
         </article>
 """

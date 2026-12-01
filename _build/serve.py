@@ -10,8 +10,18 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
+import json
+
+with open(os.path.join(ROOT, "vercel.json"), encoding="utf8") as _f:
+    GLOBAL_HEADERS = [(h["key"], h["value"]) for h in json.load(_f)["headers"][0]["headers"]]
+
 
 class Handler(http.server.SimpleHTTPRequestHandler):
+    def end_headers(self):
+        for k, v in GLOBAL_HEADERS:  # same security headers as production (incl. CSP)
+            self.send_header(k, v)
+        super().end_headers()
+
     def translate_path(self, path):
         p = super().translate_path(path)
         if os.path.isfile(p):

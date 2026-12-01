@@ -1,0 +1,21 @@
+name: check-site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify the committed HTML is what the generators produce
+        run: |
+          python3 _build/build_all.py --no-check
+          git diff --exit-code --stat || (echo "::error::Generated HTML is out of date. Run python3 _build/build_all.py and commit." && exit 1)
+      - name: Links, sitemap, canonical, hreflang, alt, JSON-LD, banned terms, headers
+        run: python3 _build/check_site.py

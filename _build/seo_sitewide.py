@@ -123,7 +123,91 @@ def strip_phone(s: str) -> str:
     return s
 
 
-def process(path: Path, lang: str):
+LABELS = {
+    ">Enviar consulta<": ">Enviar mensaje<",
+    ">Send inquiry<": ">Send message<",
+}
+NOSCRIPT = "<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>"
+
+
+def unify_labels(s: str) -> str:
+    for old, new in LABELS.items():
+        s = s.replace(old, new)
+    return s
+
+
+def drop_download_modal(s: str) -> str:
+    """The PDF-request modal is dead markup now that no page offers downloads."""
+    i = s.find('<div class="modal" id="download-modal"')
+    if i < 0:
+        return s
+    depth, j = 0, i
+    for m in re.finditer(r"</?div\b", s[i:]):
+        depth += 1 if m.group(0) == "<div" else -1
+        if depth == 0:
+            j = i + m.start() + len("</div>")
+            break
+    return s[:i].rstrip(" \t") + s[j:].lstrip("\n")
+
+
+def ensure_noscript(s: str) -> str:
+    if "</head>" in s and NOSCRIPT not in s:
+        s = s.replace("</head>", f"  {NOSCRIPT}\n</head>", 1)
+    return s
+
+
+BRAND_FULL = {"es": "FHI Ingeniería y Construcción", "en": "FHI Engineering &amp; Construction"}
+
+
+def normalize_titles(s: str, lang: str) -> str:
+    """Same brand suffix on every page: '... | FHI Ingeniería y Construcción' / '... | FHI Engineering & Construction'."""
+    pat = re.compile(r"( \| )FHI(?: Ingeniería| Engineering)?(?=</title>|\")")
+    brand = BRAND_FULL[lang]
+    s = re.sub(r"(<title>[^<]*?)" + pat.pattern + r"(</title>)", lambda m: m.group(1) + m.group(2) + brand + m.group(3), s)
+    for attr in (r'<meta property="og:title" content="', r'<meta name="twitter:title" content="'):
+        s = re.sub(r"(" + re.escape(attr) + r'[^"]*?)' + pat.pattern, lambda m: m.group(1) + m.group(2) + brand, s)
+    return s
+
+
+def optimize_images(s: str) -> str:
+    """lazy/async decoding for below-the-fold images + 800w srcset for large content images."""
+    i = s.find("<main")
+    if i < 0:
+        return s
+    head, rest = s[:i], s[i:]
+
+    def fix(m):
+        tag = m.group(0)
+        if "fetchpriority" in tag or "page-loader" in tag:
+            return tag
+        src = re.search(r'src="(/assets/img/([^"/]+)\.webp)"', tag)
+        w = re.search(r'width="(\d+)"', tag)
+        if src and w and "srcset=" not in tag and 500 <= int(w.group(1)) <= 1600 and not src.group(2).endswith("-800"):
+            orig = ROOT / "assets" / "img" / f"{src.group(2)}.webp"
+            if orig.exists():
+                from PIL import Image
+
+                im = Image.open(orig)
+                if im.width >= 1200:
+                    small = ROOT / "assets" / "img" / f"{src.group(2)}-800.webp"
+                    if not small.exists():
+                        im.resize((800, round(im.height * 800 / im.width)), Image.LANCZOS).save(small, "WEBP", quality=80)
+                    sizes = "(min-width: 1024px) 420px, 100vw" if int(w.group(1)) <= 800 else "(min-width: 1024px) 560px, 100vw"
+                    tag = tag.replace(
+                        src.group(0),
+                        f'{src.group(0)} srcset="/assets/img/{src.group(2)}-800.webp 800w, {src.group(1)} {im.width}w" sizes="{sizes}"',
+                        1,
+                    )
+        if "loading=" not in tag:
+            tag = re.sub(r"\s*/?>$", ' loading="lazy">', tag)
+        if "decoding=" not in tag:
+            tag = re.sub(r"\s*/?>$", ' decoding="async">', tag)
+        return tag
+
+    return head + re.sub(r"<img\b[^>]*>", fix, rest)
+
+
+def process(path: Path, lang: str, meta: bool = True):
     s = path.read_text(encoding="utf8")
     o = s
     s = clean_urls(s)
@@ -132,7 +216,13 @@ def process(path: Path, lang: str):
     s = strip_phone(s)
     s = s.replace("hero-layered-fg.png", "hero-layered-fg.webp")
     s = re.sub(r"(/assets/(?:css|js)/[a-z.]+)\?v=\d+", rf"\1?v={VERSION}", s)
-    s = head_meta(s, lang)
+    if meta:
+        s = head_meta(s, lang)
+        s = normalize_titles(s, lang)
+    s = optimize_images(s)
+    s = unify_labels(s)
+    s = drop_download_modal(s)
+    s = ensure_noscript(s)
     if s != o:
         path.write_text(s, encoding="utf8")
     return s != o
@@ -146,12 +236,7 @@ def main():
     # nested pages (services): only phone removal; they carry their own head/meta
     for lang in ("es", "en"):
         for f in sorted(glob.glob(str(ROOT / lang / "*" / "**" / "*.html"), recursive=True)):
-            p = Path(f)
-            t = p.read_text(encoding="utf8")
-            n = strip_phone(t)
-            if n != t:
-                p.write_text(n, encoding="utf8")
-                changed += 1
+            changed += process(Path(f), lang, meta=False)
     mail = ROOT / "mail" / "index.html"
     if mail.exists():
         s = mail.read_text(encoding="utf8")

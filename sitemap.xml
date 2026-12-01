@@ -307,4 +307,148 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://www.fhi.cl/es/publicaciones/taller-de-constructibilidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/taller-de-constructibilidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/constructability-workshop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/taller-de-constructibilidad/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/insights/constructability-workshop/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/taller-de-constructibilidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/constructability-workshop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/taller-de-constructibilidad/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/publicaciones/campanas-con-un-solo-responsable/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/campanas-con-un-solo-responsable/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/field-campaigns-single-responsibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/campanas-con-un-solo-responsable/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/insights/field-campaigns-single-responsibility/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/campanas-con-un-solo-responsable/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/field-campaigns-single-responsibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/campanas-con-un-solo-responsable/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/publicaciones/aseguramiento-de-calidad-tranques-de-relaves/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/aseguramiento-de-calidad-tranques-de-relaves/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/quality-assurance-tailings-dams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/aseguramiento-de-calidad-tranques-de-relaves/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/insights/quality-assurance-tailings-dams/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/aseguramiento-de-calidad-tranques-de-relaves/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/quality-assurance-tailings-dams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/aseguramiento-de-calidad-tranques-de-relaves/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/publicaciones/trade-off-capex-opex/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/trade-off-capex-opex/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/capex-opex-trade-off/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/trade-off-capex-opex/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/insights/capex-opex-trade-off/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/trade-off-capex-opex/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/capex-opex-trade-off/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/trade-off-capex-opex/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/proyectos/tranques-de-relaves/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/tranques-de-relaves/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/tailings-dams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/tranques-de-relaves/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/projects/tailings-dams/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/tranques-de-relaves/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/tailings-dams/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/tranques-de-relaves/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/proyectos/pilas-de-lixiviacion/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/pilas-de-lixiviacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/leach-pads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/pilas-de-lixiviacion/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/projects/leach-pads/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/pilas-de-lixiviacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/leach-pads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/pilas-de-lixiviacion/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/proyectos/botaderos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/botaderos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/waste-dumps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/botaderos/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/projects/waste-dumps/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/botaderos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/waste-dumps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/botaderos/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/proyectos/obras-asociadas/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/obras-asociadas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/associated-works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/obras-asociadas/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/projects/associated-works/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/obras-asociadas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/associated-works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/obras-asociadas/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

@@ -1,140 +1,99 @@
-# FHI Ingeniería — Sitio web corporativo
+# FHI Ingeniería y Construcción — Sitio web corporativo
 
-Sitio multipágina bilingüe (ES/EN), responsive, listo para hosting compartido o estático.
-Stack: HTML5 · CSS3 · JavaScript vanilla · imágenes WebP.
+Sitio estático bilingüe (ES/EN), publicado en Vercel (https://www.fhi.cl).
+Stack: HTML5 · CSS3 · JavaScript vanilla · imágenes WebP. No requiere npm ni build en producción:
+el HTML que está en el repositorio es lo que se publica.
 
 ## Estructura
 
 ```
 /
-├── index.html              → Redirección inteligente a /es/ o /en/
-├── .htaccess               → HTTPS, gzip, cache, seguridad
-├── robots.txt
-├── sitemap.xml
-├── README.md
-├── es/                     → Versión en español (core + empleo, sostenibilidad, portal, legal)
-│   └── servicios/          → Hub de servicios + 1 página independiente por servicio (SEO)
-├── en/                     → Versión en inglés (equivalente)
-│   └── services/           → Services hub + 1 landing page per service
-├── 404.html
-├── _build/                 → Scripts de generación (ver "Servicios")
-└── assets/
-    ├── css/style.css
-    ├── js/main.js
-    ├── img/                → Fotografías .webp
-    └── logo/               → fhi-logo.svg, fhi-logo-white.svg, favicon.ico
+├── index.html              → Redirección a /es/ o /en/
+├── vercel.json             → URLs limpias, redirección fhi.cl → www, cabeceras de seguridad (CSP, etc.)
+├── robots.txt · sitemap.xml · 404.html
+├── es/                     → Español
+│   ├── servicios/          → Hub + 5 páginas independientes por servicio
+│   ├── proyectos/          → Tipologías de obra + 4 páginas por tipo de obra
+│   └── publicaciones/      → Notas técnicas (4 artículos indexables, con fecha)
+├── en/                     → Inglés (equivalente: services/, projects/, insights/)
+├── _build/                 → Generadores y chequeos (fuente de verdad del contenido)
+├── .github/workflows/      → CI: check-site.yml
+└── assets/                 → css/, js/, img/ (.webp + variantes -800), logo/
 ```
 
-## Despliegue paso a paso
+## Flujo de trabajo
 
-### 1. Configurar el formulario (Formspree)
-
-El sitio usa **Formspree** (sin backend propio).
-
-1. Cree una cuenta en [https://formspree.io](https://formspree.io)
-2. Cree un formulario nuevo y copie el endpoint (`https://formspree.io/f/xxxxxxxx`)
-3. Reemplace `YOUR_FORM_ID` en todos los `action` de formularios:
-   - `es/index.html`, `es/contacto.html`, `es/publicaciones.html`
-   - `en/index.html`, `en/contact.html`, `en/insights.html`
+La fuente de verdad del contenido son los scripts de `_build/`. **No edite a mano el HTML generado**
+(se sobrescribe). Después de cambiar un script:
 
 ```bash
-# Desde la raíz del proyecto (macOS/Linux):
-find es en -name "*.html" -exec sed -i '' 's/YOUR_FORM_ID/xxxxxxxx/g' {} +
+python3 _build/build_all.py      # regenera todo en el orden correcto y corre los chequeos
+python3 _build/build_all.py --no-check   # solo regenerar
+python3 _build/check_site.py     # solo chequear
 ```
 
-### 2. Actualizar datos de contacto
+| Script | Qué genera / contiene |
+|--------|-----------------------|
+| `services_content.py` | Textos ES/EN de servicios, hub, textos del home |
+| `build_home.py` | Home y Nosotros/About |
+| `build_services.py` | Hub y 5 servicios, `sitemap.xml`, 404, selects de contacto |
+| `build_content.py` | Notas técnicas (publicaciones) y páginas por tipo de obra |
+| `build_pages.py` | Proyectos, Publicaciones (listado), Sostenibilidad, Empleo, Contacto, Portal |
+| `seo_sitewide.py` | Normalización global e idempotente: URLs limpias, canonical/hreflang, títulos, metadatos sociales, footer, imágenes (`loading`, `decoding`, `srcset`) |
+| `check_site.py` | Control de calidad (ver abajo) |
+| `serve.py` | Servidor local con el mismo comportamiento que Vercel (incluye cabeceras y CSP) |
 
-Antes de publicar, reemplace en todo el sitio:
+Para agregar un servicio: añadir su bloque en `SERVICES` y su clave en `ORDER` (`services_content.py`) y su slug en
+`FOOTER_SERVICES` (`seo_sitewide.py`); luego `build_all.py`.
+Para agregar una nota o tipo de obra: `NOTES`/`NOTE_ORDER` o `WORKS`/`WORK_ORDER` en `build_content.py`.
 
-| Placeholder | Descripción |
-|-------------|-------------|
-| `contacto@fhi.cl` | Email corporativo |
-| `56912345678` | WhatsApp (sin + ni espacios, para wa.me) |
-| `www.fhi.cl` | Dominio real (sitemap, canonical, OG) |
-| Nombres del equipo | En `nosotros.html` / `about.html` |
+## Chequeos automáticos (`check_site.py` y GitHub Actions)
 
-### 3. Subir a hosting
+Se ejecutan en cada push y pull request (`.github/workflows/check-site.yml`):
 
-**Hostinger / cPanel / Donweb (Apache)**
+- Todas las URLs del sitemap y todos los enlaces/recursos internos responden 200.
+- Canonical igual a la URL del sitemap; destinos hreflang existen en el sitemap.
+- Toda `<img>` tiene `alt`; todo JSON-LD es JSON válido.
+- Sin enlaces `tel:` ni términos retirados del sitio (InSAR, GISTM, Maule, Región Metropolitana…).
+- Títulos ≤ 70 caracteres y descripciones entre 50 y 165.
+- Cabeceras de seguridad presentes (CSP, X-Content-Type-Options, Referrer-Policy).
+- El HTML versionado coincide con lo que producen los generadores.
 
-1. Comprima el contenido (no la carpeta padre) en un ZIP, o suba vía FTP.
-2. Suba todos los archivos a `public_html/` (o la carpeta raíz del dominio).
-3. Verifique que `.htaccess` se subió (archivos ocultos visibles en el cliente FTP).
-4. Abra `https://sudominio.cl` — debe redirigir a `/es/` o `/en/`.
+## Vista previa
 
-**Netlify**
-
-1. Arrastre la carpeta del proyecto a Netlify Drop, o conecte el repositorio.
-2. Publish directory: raíz del proyecto (donde está `index.html`).
-3. Agregue un archivo `_redirects` si desea forzar HTTPS (Netlify lo hace por defecto).
-4. El `.htaccess` no aplica en Netlify; la redirección raíz ya está en `index.html`.
-
-**Vercel**
-
-1. `vercel` desde la raíz, o importe el proyecto en el dashboard.
-2. Framework preset: Other / Static.
-3. Opcional: cree `vercel.json` con redirects si lo necesita.
-
-### 4. DNS y SSL
-
-1. Apunte el dominio (A / CNAME) al hosting.
-2. Active SSL (Let's Encrypt en cPanel/Hostinger; automático en Netlify/Vercel).
-3. Confirme que `https://www.fhi.cl/es/` y `/en/` cargan sin mixed content.
-
-### 5. Post-lanzamiento
-
-- [ ] Enviar `sitemap.xml` a Google Search Console
-- [ ] Verificar hreflang ES/EN
-- [ ] Probar formulario de contacto de extremo a extremo
-- [ ] Probar menú móvil y filtros de proyectos
-- [ ] Actualizar fotos y LinkedIn del equipo
-- [ ] Reemplazar número de WhatsApp real
-
-## Vista previa local
-
-El sitio usa URLs limpias (`/es/servicios/`), igual que Vercel (`cleanUrls` + `trailingSlash`).
-Para verlo en local con el mismo comportamiento:
+Local (URLs limpias y cabeceras como en producción):
 
 ```bash
-cd /ruta/a/FHI
-python3 _build/serve.py 8080
-# Abrir http://localhost:8080/es/
+python3 _build/serve.py 8080     # http://localhost:8080/es/
 ```
 
-## Servicios (cómo editar)
+Vercel: cada rama y pull request genera automáticamente una **preview deployment** con URL propia
+(requiere el repositorio conectado al proyecto en Vercel; revise *Settings → Git* y *Deployment Protection*
+para decidir si las previews son públicas o requieren login).
 
-El contenido de la sección Servicios vive en **un solo archivo**: `_build/services_content.py`
-(ES + EN, 5 servicios + hub + textos del home). Después de editarlo:
+## Seguridad
 
-```bash
-python3 _build/build_services.py   # regenera hub, 5 páginas ES + 5 EN, home, selects de contacto, sitemap.xml y 404
-python3 _build/build_home.py       # reescribe Home y Nosotros/About (contenido en el propio script)
-python3 _build/build_pages.py      # reescribe Proyectos, Publicaciones, Sostenibilidad, Empleo y texto de Contacto
-```
+`vercel.json` define `Content-Security-Policy`, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`
+y `Permissions-Policy`. Si se agrega un servicio externo (analítica, mapa, formulario), hay que permitir su
+dominio en la CSP; si no, el navegador lo bloqueará (el panel de consola muestra la violación).
 
-Para agregar un servicio nuevo: añadir su bloque en `SERVICES` y su clave en `ORDER`, y sumar su slug a
-`FOOTER_SERVICES` en `_build/seo_sitewide.py` (luego correr ambos scripts).
-`python3 _build/seo_sitewide.py` es idempotente: normaliza URLs limpias, canonical/hreflang, metadatos
-sociales y el footer en todas las páginas.
+## Post-lanzamiento (acciones manuales, no automatizables desde el repo)
 
-## Funcionalidades incluidas
-
-- Header sticky con cambio de logo (blanco ↔ color) + enlace Portal
-- Empleo / Careers (vacantes + postulación)
-- Sostenibilidad / ESG (marcos GISTM–SEIA + solicitud de declaración)
-- Portal de clientes (UI de login; conectar SharePoint/SSO en producción)
-- Privacidad, Cookies y Accesibilidad (WCAG-oriented)
-- Menú móvil, animaciones al scroll, contadores, filtros de proyectos
-- Validación de formulario + envío Formspree
-- Banner de cookies (aceptar todas / solo necesarias)
-- SEO: meta, OG, hreflang, schema.org
+- [ ] **Google Search Console**: verificar la propiedad de dominio `fhi.cl` (registro DNS TXT) y enviar
+      `https://www.fhi.cl/sitemap.xml`. Revisar cobertura de las ~50 URLs y hreflang ES/EN.
+- [ ] **Google Business Profile**: crear/reclamar la ficha de FHI (categoría de servicios de ingeniería,
+      área de servicio "Chile", enlace a `https://www.fhi.cl/es/`) para aparecer en búsquedas locales.
+- [ ] Bing Webmaster Tools: importar la propiedad desde Search Console.
+- [ ] Probar el formulario de contacto de extremo a extremo.
+- [ ] Vercel: confirmar que las preview deployments por rama están activas.
 
 ## Paleta y tipografía
 
 | Token | Valor |
 |-------|-------|
 | Negro | `#0A0A0A` |
-| Naranja FHI | `#F58220` |
+| Naranja FHI | `#F58220` (fondos y texto sobre negro) |
+| Naranja texto sobre claro | `#B45309` (contraste AA 5:1; el naranja de marca sobre blanco da solo 2.6:1) |
 | Blanco | `#FFFFFF` |
 | Gris claro | `#F5F5F5` |
 | Gris medio | `#6B6B6B` |
@@ -142,13 +101,16 @@ sociales y el footer en todas las páginas.
 | Títulos | Montserrat Bold/ExtraBold |
 | Cuerpo | Inter Regular/Medium |
 
+Los botones primarios usan texto negro sobre naranja (7.6:1); el texto blanco sobre ese naranja no cumple AA.
+
 ## Notas de contenido
 
-- El copy técnico referencia estándares reales (GISTM, SERNAGEOMIN, SEIA, CDA, ICMM, Programa Tranque).
-- Los proyectos se presentan como tipologías de trabajo sin nombrar clientes (confidencialidad).
-- “Constructibilidad” reemplaza cualquier mención a EoR en este sitio.
-- Actualice cifras de contadores si dispone de datos auditados distintos.
+- Los proyectos y notas se presentan como tipologías de trabajo sin nombrar clientes (confidencialidad).
+- Las cifras y capacidades se limitan a lo que FHI puede respaldar; no se publican datos de trayectoria ajenos.
+- El portal de clientes es una interfaz de ejemplo (sin autenticación real).
 
-## Soporte
+## Decisiones de arquitectura
 
-Para cambios de marca, hosting o Formspree, edite los archivos indicados arriba. No se requieren dependencias npm ni build step para producción.
+Se evaluó migrar a un generador estático (Astro/Eleventy). Por ahora se mantiene el enfoque actual con un único
+punto de entrada (`build_all.py`) y CI que impide que el HTML quede desactualizado; la migración sigue siendo
+viable si el sitio crece (más idiomas, blog frecuente).

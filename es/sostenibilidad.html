@@ -26,6 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css?v=20261202">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 
@@ -114,34 +115,17 @@
     </div></section>
 
     <section class="cta-banner">
-      <div class="cta-banner__bg"><img src="/assets/img/cta-banner.webp" alt="" loading="lazy" width="1920" height="1080"></div>
+      <div class="cta-banner__bg"><img src="/assets/img/cta-banner.webp" alt="" loading="lazy" width="1920" height="1080" decoding="async"></div>
       <div class="cta-banner__overlay"></div>
       <div class="container reveal"><h2>¿Necesita apoyo en constructibilidad, campañas de terreno o inspección de obra?</h2>
         <a class="btn btn--primary" href="/es/contacto/">Agendemos una reunión</a></div>
     </section>
   </main>
-  <div class="modal" id="download-modal" role="dialog" aria-modal="true">
-    <div class="modal__backdrop" data-modal-close></div>
-    <div class="modal__box">
-      <button class="modal__close" type="button" data-modal-close aria-label="Cerrar">×</button>
-      <span class="overline">Descarga</span>
-      <h3 class="mb-24" data-modal-title>Declaración de sostenibilidad</h3>
-      <form action="https://formsubmit.co/contacto@fhi.cl" method="POST">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
-        <input type="hidden" name="_subject" value="Descarga sostenibilidad FHI">
-        <div class="form-group"><label for="dl-name">Nombre</label><input id="dl-name" name="name" required></div>
-        <div class="form-group"><label for="dl-email">Email</label><input id="dl-email" name="email" type="email" required></div>
-        <div class="form-group"><label for="dl-co">Empresa</label><input id="dl-co" name="company"></div>
-        <button class="btn btn--primary" type="submit">Enviar y recibir PDF</button>
-      </form>
-    </div>
-  </div>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="/assets/logo/fhi-logo-white.svg" alt="FHI" width="100" height="96">
+          <img src="/assets/logo/fhi-logo-white.svg" alt="FHI" width="100" height="96" loading="lazy" decoding="async">
           <p>Ingeniería y construcción para la minería: constructibilidad, campañas geotécnicas e hidrogeológicas, ITO y CQA.</p>
         </div>
         <div class="footer-col"><h4>Servicios</h4>

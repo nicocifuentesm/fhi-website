@@ -8,7 +8,10 @@
     document.documentElement.classList.add("is-loading");
     const MIN_MS = 700;
     const started = performance.now();
+    let hidden = false;
     const hide = () => {
+      if (hidden) return;
+      hidden = true;
       const wait = Math.max(0, MIN_MS - (performance.now() - started));
       window.setTimeout(() => {
         loader.classList.add("is-done");
@@ -18,7 +21,10 @@
       }, wait);
     };
     if (document.readyState === "complete") hide();
-    else window.addEventListener("load", hide, { once: true });
+    else {
+      window.addEventListener("load", hide, { once: true });
+      window.setTimeout(hide, 2500); /* never block the page on a slow font or image */
+    }
   }
 
   /* ---------- Header scroll ---------- */

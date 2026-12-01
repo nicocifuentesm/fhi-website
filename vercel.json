@@ -4,33 +4,68 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "fhi.cl" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "fhi.cl"
+        }
+      ],
       "destination": "https://www.fhi.cl/$1",
       "permanent": true
     },
-    { "source": "/es/servicios.html", "destination": "/es/servicios/", "permanent": true },
-    { "source": "/en/services.html", "destination": "/en/services/", "permanent": true }
+    {
+      "source": "/es/servicios.html",
+      "destination": "/es/servicios/",
+      "permanent": true
+    },
+    {
+      "source": "/en/services.html",
+      "destination": "/en/services/",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-tR6aOKOWretq+I0k1iYEu67u5blGvNueRLlU0rJqnyA=' 'sha256-0wTLuC8hJncbU7sdFKU+OIFJlwZvx/XycBmrrGHz5d0='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com https://maps.google.com; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-ancestors 'self'"
+        }
       ]
     },
     {
       "source": "/assets/(img|logo)/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/assets/(css|js)/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]
