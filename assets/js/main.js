@@ -154,7 +154,8 @@
     l.addEventListener("click", () => activatePin(l.dataset.pin))
   );
 
-  /* ---------- Contact form validation (Formspree) ---------- */
+  /* ---------- Contact form validation (FormSubmit) ---------- */
+  const FORM_RECIPIENTS = ["contacto@fhi.cl", "hugo.izquierdo@fhi.cl"];
   const form = document.querySelector("#contact-form");
   if (form) {
     form.addEventListener("submit", async (e) => {
@@ -184,12 +185,24 @@
       }
 
       try {
-        const res = await fetch(form.action, {
-          method: "POST",
-          body: new FormData(form),
-          headers: { Accept: "application/json" },
-        });
-        if (res.ok) {
+        /* Envío directo a cada destinatario vía FormSubmit (sin cuenta de terceros). */
+        const results = await Promise.all(
+          FORM_RECIPIENTS.map(async (to) => {
+            try {
+              const res = await fetch(`https://formsubmit.co/ajax/${to}`, {
+                method: "POST",
+                body: new FormData(form),
+                headers: { Accept: "application/json" },
+              });
+              const data = await res.json().catch(() => ({}));
+              return res.ok && String(data.success) === "true";
+            } catch (err) {
+              return false;
+            }
+          })
+        );
+        const delivered = results.some(Boolean);
+        if (delivered) {
           const success = document.querySelector(".form-success");
           if (success) success.classList.add("is-visible");
           form.reset();
