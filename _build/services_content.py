@@ -251,7 +251,7 @@ SERVICES = {
             "intro_h2": "Un servicio integral, de la licitación al informe",
             "intro": [
                 "FHI asume la responsabilidad integral de la campaña. Contratamos, gestionamos y administramos a los contratistas especializados, supervisamos la ejecución en terreno y aseguramos la calidad de cada dato que sustenta las decisiones de ingeniería. El cliente se relaciona con un único frente técnico.",
-                "Nuestro equipo combina trayectoria en consultoras de ingeniería y en empresas de perforación, con trabajo directo en operaciones de la gran minería chilena y presencia local en la Región del Maule.",
+                "Nuestro equipo combina trayectoria en consultoras de ingeniería y en empresas de perforación, con trabajo directo en operaciones de la gran minería chilena y presencia en terreno en distintas regiones de Chile.",
             ],
             "image_alt": "Supervisor geotécnico revisando testigos de sondaje junto a un equipo de perforación en una faena minera",
             "includes_h2": "Seis frentes de trabajo, un mismo estándar",
@@ -351,7 +351,7 @@ SERVICES = {
             "intro_h2": "An end-to-end service, from tender to report",
             "intro": [
                 "FHI takes full responsibility for the campaign. We contract, manage and administer specialist contractors, supervise field execution and assure the quality of every data point that supports engineering decisions. The client deals with a single technical front.",
-                "Our team combines a background in engineering consultancies and drilling companies, with direct work at large-scale Chilean mining operations and a local presence in the Maule Region.",
+                "Our team combines a background in engineering consultancies and drilling companies, with direct work at large-scale Chilean mining operations and a field presence across several regions of Chile.",
             ],
             "image_alt": "Geotechnical supervisor logging drill core next to a drilling rig at a mine site",
             "includes_h2": "Six workstreams, one standard",
@@ -885,7 +885,7 @@ HUB = {
         "title": "Servicios de ingeniería y construcción para minería | FHI",
         "desc": "Ingeniería de la construcción, campañas geotécnicas e hidrogeológicas, talleres de valor, ITO y CQA, y gestión de proyectos para minería en Chile.",
         "h1": "Servicios de ingeniería y construcción para la minería",
-        "lead": "Acompañamos a operadores y contratistas mineros desde la ingeniería conceptual hasta la construcción, con la experiencia de terreno de un equipo formado en consultoras de ingeniería y empresas de perforación, y con la cercanía de una firma con base operativa en la Región Metropolitana y equipo residente en la Región del Maule.",
+        "lead": "Acompañamos a operadores y contratistas mineros desde la ingeniería conceptual hasta la construcción, con la experiencia de terreno de un equipo formado en consultoras de ingeniería y empresas de perforación, y con la cercanía de una firma con base en Chile y equipos presentes en terreno en distintas regiones.",
         "grid_overline": "Líneas de servicio",
         "grid_h2": "Cinco servicios, un mismo estándar técnico",
         "stage_h2": "Servicios por etapa del proyecto",
@@ -910,7 +910,7 @@ HUB = {
         ],
         "faq": [
             ("¿Qué servicios ofrece FHI?", "Ingeniería de la construcción (constructibilidad, programa maestro, PEP, CAPEX/OPEX y trade-off), campañas geotécnicas e hidrogeológicas, talleres de valor, ITO y CQA, y gestión de proyectos con soporte Back Office."),
-            ("¿Dónde trabaja FHI?", "FHI tiene base operativa en la Región Metropolitana y un equipo profesional con residencia permanente en la Región del Maule, y presta servicios en faenas mineras de Chile."),
+            ("¿Dónde trabaja FHI?", "FHI tiene base en Chile, con equipos que trabajan en terreno en distintas regiones del país, y presta servicios en faenas mineras de Chile."),
             ("¿Atienden solo a la gran minería?", "No. Nuestro propósito es acercar soluciones técnicas de alto estándar, probadas en la gran minería, a la pequeña y mediana minería, con apoyo ágil y riguroso."),
             ("¿Cómo solicito una propuesta?", "Escríbanos desde la página de <a href=\"/es/contacto/\">contacto</a> con una breve descripción del alcance y le responderemos con una propuesta de trabajo."),
         ],
@@ -919,7 +919,7 @@ HUB = {
         "title": "Engineering & Construction Services for Mining | FHI",
         "desc": "Construction engineering, geotechnical and hydrogeological campaigns, value workshops, ITO and CQA, and project management for mining in Chile.",
         "h1": "Engineering and construction services for mining",
-        "lead": "We support mine operators and contractors from conceptual engineering through construction, with the field experience of a team trained at engineering consultancies and drilling companies, and with the proximity of a firm based in the Metropolitan Region with a resident team in the Maule Region.",
+        "lead": "We support mine operators and contractors from conceptual engineering through construction, with the field experience of a team trained at engineering consultancies and drilling companies, and with the proximity of a firm based in Chile with teams working in the field across several regions.",
         "grid_overline": "Service lines",
         "grid_h2": "Five services, one technical standard",
         "stage_h2": "Services by project stage",
@@ -944,7 +944,7 @@ HUB = {
         ],
         "faq": [
             ("What services does FHI offer?", "Construction engineering (constructability, master schedule, execution plan, CAPEX/OPEX and trade-off), geotechnical and hydrogeological campaigns, value workshops, ITO and CQA, and project management with Back Office support."),
-            ("Where does FHI work?", "FHI is based in the Metropolitan Region with a professional team permanently resident in the Maule Region, and provides services at mine sites across Chile."),
+            ("Where does FHI work?", "FHI is based in Chile, with teams working in the field across several regions, and provides services at mine sites across the country."),
             ("Do you only serve large-scale mining?", "No. Our purpose is to bring high-standard technical solutions, proven in large-scale mining, to small and medium-scale mining, with agile and rigorous support."),
             ("How do I request a proposal?", "Write to us from the <a href=\"/en/contact/\">contact</a> page with a short description of the scope and we will reply with a work proposal."),
         ],
