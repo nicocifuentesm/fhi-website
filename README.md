@@ -12,8 +12,12 @@ Stack: HTML5 · CSS3 · JavaScript vanilla · imágenes WebP.
 ├── robots.txt
 ├── sitemap.xml
 ├── README.md
-├── es/                     → Versión en español (12 páginas: core + empleo, sostenibilidad, portal, legal)
-├── en/                     → Versión en inglés (12 páginas equivalentes)
+├── es/                     → Versión en español (core + empleo, sostenibilidad, portal, legal)
+│   └── servicios/          → Hub de servicios + 1 página independiente por servicio (SEO)
+├── en/                     → Versión en inglés (equivalente)
+│   └── services/           → Services hub + 1 landing page per service
+├── 404.html
+├── _build/                 → Scripts de generación (ver "Servicios")
 └── assets/
     ├── css/style.css
     ├── js/main.js
@@ -45,7 +49,6 @@ Antes de publicar, reemplace en todo el sitio:
 | Placeholder | Descripción |
 |-------------|-------------|
 | `contacto@fhi.cl` | Email corporativo |
-| `+56 2 2345 6789` | Teléfono |
 | `56912345678` | WhatsApp (sin + ni espacios, para wa.me) |
 | `www.fhi.cl` | Dominio real (sitemap, canonical, OG) |
 | Nombres del equipo | En `nosotros.html` / `about.html` |
@@ -89,11 +92,28 @@ Antes de publicar, reemplace en todo el sitio:
 
 ## Vista previa local
 
+El sitio usa URLs limpias (`/es/servicios/`), igual que Vercel (`cleanUrls` + `trailingSlash`).
+Para verlo en local con el mismo comportamiento:
+
 ```bash
 cd /ruta/a/FHI
-python3 -m http.server 8080
+python3 _build/serve.py 8080
 # Abrir http://localhost:8080/es/
 ```
+
+## Servicios (cómo editar)
+
+El contenido de la sección Servicios vive en **un solo archivo**: `_build/services_content.py`
+(ES + EN, 5 servicios + hub + textos del home). Después de editarlo:
+
+```bash
+python3 _build/build_services.py   # regenera hub, 5 páginas ES + 5 EN, home, selects de contacto, sitemap.xml y 404
+```
+
+Para agregar un servicio nuevo: añadir su bloque en `SERVICES` y su clave en `ORDER`, y sumar su slug a
+`FOOTER_SERVICES` en `_build/seo_sitewide.py` (luego correr ambos scripts).
+`python3 _build/seo_sitewide.py` es idempotente: normaliza URLs limpias, canonical/hreflang, metadatos
+sociales y el footer en todas las páginas.
 
 ## Funcionalidades incluidas
 

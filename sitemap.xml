@@ -6,6 +6,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -13,160 +14,296 @@
     <loc>https://www.fhi.cl/en/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/es/nosotros.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/nosotros.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/about.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fhi.cl/en/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/nosotros.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/about.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fhi.cl/es/servicios.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services.html"/>
+    <loc>https://www.fhi.cl/es/servicios/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/en/services.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services.html"/>
+    <loc>https://www.fhi.cl/en/services/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/es/proyectos.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects.html"/>
+    <loc>https://www.fhi.cl/es/servicios/ingenieria-de-la-construccion/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/ingenieria-de-la-construccion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/construction-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/ingenieria-de-la-construccion/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/services/construction-engineering/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/ingenieria-de-la-construccion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/construction-engineering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/ingenieria-de-la-construccion/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/servicios/campanas-geotecnicas-hidrogeologicas/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/campanas-geotecnicas-hidrogeologicas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/geotechnical-hydrogeological-campaigns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/campanas-geotecnicas-hidrogeologicas/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/services/geotechnical-hydrogeological-campaigns/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/campanas-geotecnicas-hidrogeologicas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/geotechnical-hydrogeological-campaigns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/campanas-geotecnicas-hidrogeologicas/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/servicios/talleres-de-valor/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/talleres-de-valor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/value-workshops/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/talleres-de-valor/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/services/value-workshops/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/talleres-de-valor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/value-workshops/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/talleres-de-valor/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/servicios/ito-cqa/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/ito-cqa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/construction-inspection-cqa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/ito-cqa/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/services/construction-inspection-cqa/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/ito-cqa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/construction-inspection-cqa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/ito-cqa/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/servicios/gestion-de-proyectos-back-office/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/gestion-de-proyectos-back-office/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/project-management-back-office/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/gestion-de-proyectos-back-office/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/services/project-management-back-office/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/servicios/gestion-de-proyectos-back-office/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/services/project-management-back-office/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/servicios/gestion-de-proyectos-back-office/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/nosotros/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/nosotros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/nosotros/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/en/projects.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects.html"/>
+    <loc>https://www.fhi.cl/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/nosotros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/nosotros/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/es/publicaciones.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights.html"/>
+    <loc>https://www.fhi.cl/es/proyectos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/proyectos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/proyectos/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/contacto/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/contacto/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.fhi.cl/es/publicaciones/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/en/insights.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights.html"/>
+    <loc>https://www.fhi.cl/en/insights/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/publicaciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/publicaciones/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/es/contacto.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/contacto.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/contact.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fhi.cl/en/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/contacto.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/contact.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fhi.cl/es/empleo.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/empleo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/careers.html"/>
+    <loc>https://www.fhi.cl/es/empleo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/empleo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/careers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/empleo/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/en/careers.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/empleo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/careers.html"/>
+    <loc>https://www.fhi.cl/en/careers/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/empleo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/careers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/empleo/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/es/sostenibilidad.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/sostenibilidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/sustainability.html"/>
+    <loc>https://www.fhi.cl/es/sostenibilidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/sostenibilidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/sustainability/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/sostenibilidad/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/en/sustainability.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/sostenibilidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/sustainability.html"/>
+    <loc>https://www.fhi.cl/en/sustainability/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/sostenibilidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/sustainability/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/sostenibilidad/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/es/portal.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/portal.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/portal.html"/>
+    <loc>https://www.fhi.cl/es/portal/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/portal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/portal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/portal/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/en/portal.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/portal.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/portal.html"/>
+    <loc>https://www.fhi.cl/en/portal/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/portal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/portal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/portal/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/es/privacidad.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/privacy.html"/>
+    <loc>https://www.fhi.cl/es/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/privacidad/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/en/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/privacy.html"/>
+    <loc>https://www.fhi.cl/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/privacidad/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/es/cookies.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/cookies.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/cookies.html"/>
+    <loc>https://www.fhi.cl/es/cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/cookies/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/en/cookies.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/cookies.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/cookies.html"/>
+    <loc>https://www.fhi.cl/en/cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/cookies/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/es/accesibilidad.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/accesibilidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/accessibility.html"/>
+    <loc>https://www.fhi.cl/es/accesibilidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/accesibilidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/accesibilidad/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.fhi.cl/en/accessibility.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/accesibilidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/accessibility.html"/>
+    <loc>https://www.fhi.cl/en/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fhi.cl/es/accesibilidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fhi.cl/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fhi.cl/es/accesibilidad/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
