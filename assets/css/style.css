@@ -2180,9 +2180,16 @@ textarea:focus-visible {
     align-items: start;
   }
 }
+/* Sticky only in the 2-col desktop layout. On mobile a single column + sticky
+   makes "01 / 02" stick over the following body text while scrolling. */
 .service-detail__meta {
-  position: sticky;
-  top: 100px;
+  position: static;
+}
+@media (min-width: 1024px) {
+  .service-detail__meta {
+    position: sticky;
+    top: calc(var(--header-h) + 24px);
+  }
 }
 .service-detail__num {
   font-family: var(--font-display);
@@ -2192,6 +2199,18 @@ textarea:focus-visible {
   line-height: 1;
   letter-spacing: -0.04em;
   margin-bottom: 16px;
+}
+@media (max-width: 1023px) {
+  .service-detail__num {
+    font-size: clamp(36px, 10vw, 48px);
+    margin-bottom: 10px;
+  }
+  .service-detail {
+    padding: 56px 0;
+  }
+  .service-detail__grid {
+    gap: 20px;
+  }
 }
 .service-detail h2 {
   font-size: clamp(24px, 3vw, 36px);
